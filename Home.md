@@ -1,1 +1,1 @@
-![](WeChat Image_20190916165320.jpg)Welcome to the ArthurChenCoding.github.io wiki!
+[[https://arthurchencoding.github.io/ArthurChenCoding/ArthurChenCoding.github.io/blob/master/img/WeChat Image_20190916165320.jpg]]
